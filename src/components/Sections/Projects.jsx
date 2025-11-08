@@ -3,28 +3,45 @@ import { Github, ExternalLink } from 'lucide-react';
 const Projects = ({ projectsRef }) => {
   const projects = [
     {
-      title: 'Landing Page Kidding',
-      description: 'Landing page untuk Kidding Web yang menampilkan informasi produk dan layanan.',
-      image: '/image2.png',
-      tech: ['React', 'Tailwind CSS'],
-      github: 'https://github.com/Ramadan-dukuh/Kidding.git',
-      demo: 'https://kidding.vercel.app/'
+      title: "Kidding",
+      description:
+        "Kidding adalah website yang saya buat untuk menjual jasa saya dalam membuat website",
+      image: "/image2.png",
+      tech: ["React", "Tailwind CSS"],
+      github: "https://github.com/Ramadan-dukuh/Kidding.git",
+      demo: "https://kidding.vercel.app/",
     },
     {
-      title: 'Guest Book',
-      description: 'Aplikasi buku tamu untuk mencatat pengunjung dan laporan',
-      image: '/image3.png',
-      tech: ['Chart','PHP','Mysql'],
-      github: 'https://github.com/Ramadan-dukuh/BukuTamu.git',
-      demo: 'https://bukutamu.infinityfreeapp.com/'
+      title: "Guest Book",
+      description: "Aplikasi buku tamu untuk mencatat pengunjung dan laporan",
+      image: "/image3.png",
+      tech: ["Chart", "PHP", "Mysql"],
+      github: "https://github.com/Ramadan-dukuh/BukuTamu.git",
+      demo: "https://bukutamu.infinityfreeapp.com/",
     },
     {
-      title: 'Bor Air',
-      description: 'Landing Page untuk layanan jasa Bor Air yang ada di Jakarta Timur',
-      image: '/image1.png',
-      tech: ['Parallax'],
-      github: 'https://github.com/Ramadan-dukuh/BorAir.git',
-      demo: 'https://bor-air.vercel.app/'
+      title: "WaterDrill",
+      description:
+        "Landing Page untuk layanan jasa Bor Air yang ada di Jakarta Timur",
+      image: "/image1.png",
+      tech: ["Parallax"],
+      github: "https://github.com/Ramadan-dukuh/BorAir.git",
+      demo: "https://bor-air.vercel.app/",
+    },
+    {
+      title: "BunBelieveIt",
+      description: "Landing Page untuk Produk Roti UMKM Lokal untuk keperluan lomba",
+      image: "/image4.png",
+      tech: ["React", "Tailwind CSS"],
+      github: "https://github.com/Vlysianna/BunBelieveIt.git",
+      demo: "https://bun-believe-it.vercel.app/",
+    },
+    {
+      title: "Incultura",
+      description: "Landing Page yang berisikan mengenai budaya Indonesia serta games yang menarik untuk keperluan lomba",
+      image: "/image5.png",
+      tech: ["Next.js", "Tailwind CSS"],
+      github: "https://github.com/Vlysianna/incultura.git"
     }
   ];
 
