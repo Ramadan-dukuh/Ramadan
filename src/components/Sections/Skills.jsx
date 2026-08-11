@@ -1,4 +1,4 @@
-import { Code, Palette, Database, Globe } from 'lucide-react';
+ import { Code, Palette, Database, Globe } from 'lucide-react';
 
 const Skills = ({ skillsRef }) => {
   const skills = [
