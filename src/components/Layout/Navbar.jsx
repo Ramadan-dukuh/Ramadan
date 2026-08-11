@@ -4,7 +4,7 @@ import { Menu, X } from 'lucide-react';
 const Navbar = ({ scrollToSection }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const sections = ['about', 'skills', 'projects', 'contact'];
+  const sections = ['about', 'experience', 'certifications', 'skills', 'projects', 'contact'];
 
   const handleNavClick = (section) => {
     scrollToSection(section);

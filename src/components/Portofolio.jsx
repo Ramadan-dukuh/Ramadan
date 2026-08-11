@@ -4,6 +4,8 @@ import Navbar from '../components/Layout/Navbar';
 import Footer from '../components/Layout/Footer';
 import Hero from '../components/Sections/Hero';
 import About from '../components/Sections/About';
+import Experience from '../components/Sections/Experience';
+import Certifications from '../components/Sections/Certifications';
 import Skills from '../components/Sections/Skills';
 import Projects from '../components/Sections/Projects';
 import Contact from '../components/Sections/Contact';
@@ -14,8 +16,10 @@ const Portfolio = () => {
   
   // Refs for sections
   const aboutRef = useRef(null);
+  const experienceRef = useRef(null);
   const skillsRef = useRef(null);
   const projectsRef = useRef(null);
+  const certifiacteRef = useRef(null);
   const contactRef = useRef(null);
 
   // Loading screen effect
@@ -39,7 +43,7 @@ const Portfolio = () => {
       { threshold: 0.6 }
     );
 
-    const sections = [aboutRef, skillsRef, projectsRef, contactRef];
+    const sections = [aboutRef, experienceRef, skillsRef, projectsRef, contactRef];
     sections.forEach((ref) => {
       if (ref.current) observer.observe(ref.current);
     });
@@ -53,7 +57,9 @@ const Portfolio = () => {
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
-    element.scrollIntoView({ behavior: 'smooth' });
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
   };
 
   // Form handling
@@ -86,6 +92,8 @@ const Portfolio = () => {
       <Navbar activeSection={activeSection} scrollToSection={scrollToSection} />
       <Hero scrollToSection={scrollToSection} />
       <About aboutRef={aboutRef} />
+      <Experience experienceRef={experienceRef} />
+      <Certifications certifiacteRef={certifiacteRef} />
       <Skills skillsRef={skillsRef} />
       <Projects projectsRef={projectsRef} />
       <Contact 
