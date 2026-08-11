@@ -22,14 +22,17 @@ const About = ({ aboutRef }) => {
                 <span className="font-semibold text-[#212A3D]">
                   Muhamad Rizki Ramadan
                 </span>
-                , a passionate Software Engineering student (RPL) in my Third
-                year at SMK.
+                , a Computer Science student at Jakarta State University {""}
+                <span className="font-semibold text-[#212A3D]">
+                  (Universitas Negeri Jakarta).
+                </span>
               </p>
               <p className="text-lg leading-relaxed text-gray-700">
-                I enjoy exploring the world of web development — turning ideas
-                into responsive, user-friendly websites using clean and modern
-                code. I'm constantly learning and improving, with a strong
-                interest in front-end design and interactive experiences.
+                I am deeply passionate about modern web development and software
+                engineering — transforming complex ideas into responsive,
+                user-friendly applications using clean and efficient code. I'm
+                continually learning and expanding my skills in front-end design
+                and interactive web technologies.
               </p>
 
               <div className="pt-4">
@@ -39,8 +42,8 @@ const About = ({ aboutRef }) => {
                 <ul className="space-y-3">
                   {[
                     "Web Development",
+                    "Software Engineering",
                     "UI/UX Design",
-                    "Responsive Design",
                     "Frontend Development",
                   ].map((item, i) => (
                     <li key={i} className="flex items-center group">
@@ -60,14 +63,14 @@ const About = ({ aboutRef }) => {
               <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-[#212A3D]/20 rounded-full blur-2xl"></div>
               <div className="absolute bottom-1/4 right-1/4 w-40 h-40 bg-[#394867]/20 rounded-full blur-2xl"></div>
 
-              {/* Main Frame - Lebih kecil dari foto */}
+              {/* Main Frame */}
               <div className="relative w-80 h-80 bg-gradient-to-br from-[#212A3D] to-[#394867] rounded-3xl shadow-2xl">
                 {/* Corner Accents */}
                 <div className="absolute -top-2 -left-2 w-6 h-6 border-t-4 border-l-4 border-[#EFF5E4] rounded-tl-lg"></div>
                 <div className="absolute -bottom-2 -right-2 w-6 h-6 border-b-4 border-r-4 border-[#EFF5E4] rounded-br-lg"></div>
               </div>
 
-              {/* Floating Photo - Keluar dari frame */}
+              {/* Floating Photo */}
               <div className="absolute top-0 w-80 h-110 transition-transform duration-300">
                 <img
                   src="Rcoffe.png"
