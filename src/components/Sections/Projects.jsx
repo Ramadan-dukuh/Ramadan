@@ -6,7 +6,7 @@ const Projects = ({ projectsRef }) => {
       title: "Kidding",
       description:
         "Website penyedia layanan pembuatan website modern dan responsif.",
-      image: "/image2.png", // Gambar lokal
+      image: "/project/image2.png", // Gambar lokal
       tech: ["React", "Tailwind CSS"],
       github: "https://github.com/Ramadan-dukuh/Kidding.git",
       demo: "https://kidding.vercel.app/",
@@ -15,7 +15,8 @@ const Projects = ({ projectsRef }) => {
       title: "Who Is Impostor Game",
       description:
         "Game interaktif tebak 'Impostor' yang seru untuk dimainkan bersama teman-teman secara langsung.",
-      demo: "https://who-is-impostor-game.vercel.app/", // Tidak ada field 'image', otomatis ambil preview dari URL ini
+      demo: "https://who-is-impostor-game.vercel.app/",
+      image: "/project/impostor.png",
       tech: ["React", "Tailwind CSS", "Game Logic"],
       github: "",
     },
@@ -28,9 +29,18 @@ const Projects = ({ projectsRef }) => {
       github: "",
     },
     {
+      title: "Toko Husin AI",
+      description:
+        "Platform dashboard customer service dan evaluasi AI bot untuk operasional UMKM multi-marketplace.",
+      demo: "https://compare-unj.vercel.app/",
+      image: "/project/image6.png",
+      tech: ["Next.js", "Tailwind CSS", "AI Assistant"],
+      github: "",
+    },
+    {
       title: "Guest Book",
       description: "Aplikasi buku tamu digital untuk mencatat pengunjung dan rekap laporan.",
-      image: "/image3.png",
+      image: "/project/image3.png",
       tech: ["Chart.js", "PHP", "MySQL"],
       github: "https://github.com/Ramadan-dukuh/BukuTamu.git",
       demo: "https://bukutamu.infinityfreeapp.com/",
@@ -39,7 +49,7 @@ const Projects = ({ projectsRef }) => {
       title: "WaterDrill",
       description:
         "Landing page modern untuk layanan jasa bor air profesional di daerah Jakarta Timur.",
-      image: "/image1.png",
+      image: "/project/image1.png",
       tech: ["HTML/CSS", "JavaScript", "Parallax"],
       github: "https://github.com/Ramadan-dukuh/BorAir.git",
       demo: "https://bor-air.vercel.app/",
@@ -47,7 +57,7 @@ const Projects = ({ projectsRef }) => {
     {
       title: "BunBelieveIt",
       description: "Landing page produk roti UMKM lokal yang dibuat untuk keperluan kompetisi.",
-      image: "/image4.png",
+      image: "/project/image4.png",
       tech: ["React", "Tailwind CSS"],
       github: "https://github.com/Vlysianna/BunBelieveIt.git",
       demo: "https://bun-believe-it.vercel.app/",
@@ -55,7 +65,7 @@ const Projects = ({ projectsRef }) => {
     {
       title: "Incultura",
       description: "Platform edukasi kebudayaan Indonesia interaktif yang dilengkapi dengan mini-games.",
-      image: "/image5.png",
+      image: "/project/image5.png",
       tech: ["Next.js", "Tailwind CSS"],
       github: "https://github.com/Vlysianna/incultura.git",
       demo: "",

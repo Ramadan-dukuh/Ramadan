@@ -6,38 +6,45 @@ const Certifications = ({ certsRef }) => {
 
   const certificates = [
     {
+      title: "3rd Winner Hackathon COMPARE 2026",
+      issuer: "BEMP Ilmu Komputer Universitas Negeri Jakarta (UNJ)",
+      date: "2026",
+      image: "/certificate/compare.png",
+      link: "https://www.linkedin.com/in/muhamadrizkiramadan/details/certifications/",
+    },
+    {
       title: "Award Certificate",
       issuer: "Amikom Purwokerto University",
       date: "2025",
-      image: "https://media.licdn.com/dms/image/v2/D562DAQFNJXtg2bQ6Ag/profile-treasury-document-images_1280/B56ZtaHDahHYAU-/1/1766743368853?e=1787184000&v=beta&t=AZ11EyzHCFYAVKgs5CgsflouS2Qc9eOXouwyOOCVHQo", // Ganti dengan foto/scan sertifikatmu
+      image: "/certificate/iitc.png",
       link: "https://www.linkedin.com/in/muhamadrizkiramadan/overlay/Certifications/1512149357/treasury/?profileId=ACoAAEX2YkMBGLgpucxLupKHDDq_oYbsEI-wv2w",
     },
     {
       title: "Certificate of Participation INCEPTION",
       issuer: "Himpunan Jurusan Teknik Informatika Universitas Trisakti",
       date: "2025",
-      image: "https://media.licdn.com/dms/image/v2/D562DAQFBL0ARJa9T7w/profile-treasury-image-shrink_800_800/B56ZruA4reHYAY-/0/1764929803535?e=1787061600&v=beta&t=6_4-wN8t55f6JALzv5O_AnP20IwcaRHLS2idAnyVZTg",
+      image: "/certificate/inception.png",
       link: "https://www.linkedin.com/in/muhamadrizkiramadan/details/certifications/",
     },
     {
       title: "Certificate of Appreciation",
       issuer: "Enterprise Engineering Summit Universitas Indonesia (ENTERNS UI) 2026",
       date: "2025",
-      image: "https://media.licdn.com/dms/image/v2/D562DAQH_QqMXmleYKg/profile-treasury-image-shrink_800_800/B56Zphx5nWJoAY-/0/1762577069091?e=1787061600&v=beta&t=sSo_LlqEHJzK_Q1WhHUDcuL7GQ2uCkolxKKsfotAh_Y",
+      image: "/certificate/enternsui.png",
       link: "https://www.linkedin.com/in/muhamadrizkiramadan/details/certifications/",
     },
     {
       title: "2nd Winner AWS Micro Influencer Competition",
       issuer: "Amazon Web Services (AWS)",
       date: "2024",
-      image: "https://media.licdn.com/dms/image/v2/D562DAQF_9pX4e8AUcA/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1732854871335?e=1787061600&v=beta&t=iXME1qZKkdIlXJQznE22Kp_7cKQlZBiWkeDP5HwhUOI",
+      image: "/certificate/aws.png",
       link: "https://www.linkedin.com/in/muhamadrizkiramadan/details/certifications/",
     },
     {
       title: "Internship Certificate",
       issuer: "PT Rahmah Grup Internasional",
       date: "2026",
-      image: "https://media.licdn.com/dms/image/v2/D562DAQGxitgMQ-bOfQ/profile-treasury-document-cover-images_1920/B56Z_w_RxwGcBE-/0/1786454548916?e=1787061600&v=beta&t=M_R1iXu_a8HdJGZD-0Y_HTMFbKmXjAl6lt6AWHO3SNc",
+      image: "/certificate/pkl.png",
       link: "https://www.linkedin.com/in/muhamadrizkiramadan/details/certifications/",
     },
   ];
